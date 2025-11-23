@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">NotesApp</string>
+
+    <string name="label_storage">Storage:</string>
+    <string name="storage_shared_prefs">SharedPreferences</string>
+    <string name="storage_file">File</string>
+
+    <string name="menu_add_note">Add Note</string>
+    <string name="menu_delete_note">Delete Note</string>
+
+    <string name="hint_note_name">Note name</string>
+    <string name="hint_note_content">Note content</string>
+    <string name="button_save">Save note</string>
+    <string name="button_delete">Delete selected note</string>
+
+    <string name="error_empty">Please fill in both fields.</string>
+    <string name="toast_note_saved">Note saved.</string>
+    <string name="toast_note_deleted">Note deleted.</string>
+    <string name="toast_select_note">Please select a note to delete.</string>
+
+    <string-array name="storage_types">
+        <item>@string/storage_shared_prefs</item>
+        <item>@string/storage_file</item>
+    </string-array>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="listViewDeleteNotes" type="id" />
+    <item name="buttonDeleteNote" type="id" />
+    <item name="buttonAddNote" type="id" />
+</resources>

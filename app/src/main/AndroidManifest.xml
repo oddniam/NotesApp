@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.notesapp">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NotesApp">
+
+        <!-- Only used inside app -->
+        <activity
+            android:name=".AddNoteActivity"
+            android:label="@string/menu_add_note"
+            android:exported="false" />
+
+        <!-- Only used inside app -->
+        <activity
+            android:name=".DeleteNoteActivity"
+            android:label="@string/menu_delete_note"
+            android:exported="false" />
+
+        <!-- Launcher activity (has intent-filter, so exported = true) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
